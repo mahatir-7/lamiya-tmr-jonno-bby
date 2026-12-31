@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="bn-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd9e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Amr jan Lamiya🥺🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#ffd9e5;--paper:#5a1f36;--pink:#fff0f5;--ink:#4a1a2e;--gold:#ff8fb1;--rose:#e0487a}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%;height:100%;-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{background:var(--sky);color:var(--paper);font-family:Kalam,"Comic Sans MS",cursive;text-align:center;overflow:hidden;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;height:100%;height:100dvh;overflow-y:auto;overflow-x:hidden;display:flex;padding:calc(24px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+section{display:none;margin:auto;max-width:360px;width:100%}
+section.on{display:block;animation:in .5s}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+h1{font-size:2.3rem;line-height:1.3;margin-bottom:14px}
+p{font-size:1.2rem;line-height:1.7;margin:10px 0}
+button{font:700 1.1rem Kalam,"Comic Sans MS",cursive;border:0;border-radius:40px;padding:12px 30px;background:var(--gold);color:var(--ink);margin:14px 6px 0;cursor:pointer;touch-action:manipulation;-webkit-appearance:none;appearance:none}
+button:disabled{opacity:.35}
+.on .paper{animation:open 1.1s cubic-bezier(.2,1.4,.4,1)}@keyframes open{from{opacity:0;transform:translateY(60px) rotate(8deg) scale(.6)}}.paper{background:var(--pink);color:var(--ink);border-radius:6px;padding:22px;transform:rotate(-1.5deg);box-shadow:8px 10px 0 var(--rose)}
+.big{font-size:5rem;font-weight:700;color:var(--rose);line-height:1.2}
+.paper .big{color:var(--rose)}
+.stars{position:relative;aspect-ratio:300/230}.stars svg{width:100%;height:100%;fill:none;pointer-events:none;stroke:var(--rose);stroke-width:3;overflow:visible}#heart{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s,fill 1s 1.6s;fill:transparent}.stars.done #heart{stroke-dashoffset:0;fill:#ef6f8e44}.stars button{position:absolute;touch-action:manipulation;transform:translate(-50%,-50%);margin:0;font-size:2.4rem;line-height:1;background:none;color:#f06292;padding:8px}
+.long{text-align:left;transform:none}.long p{font-size:1.1rem}.name{font-size:3.6rem;font-weight:700;color:var(--rose);white-space:nowrap}.name span{display:inline-block;animation:drop .8s backwards,bob 2s 3s infinite}@keyframes drop{from{opacity:0;transform:translateY(-120px) rotate(-40deg) scale(2)}}@keyframes bob{50%{transform:translateY(-10px)}}.heart{position:fixed;bottom:-30px;pointer-events:none;animation:up 6s linear forwards}@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}#note{min-height:110px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.heart{display:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<main>
+<section class="on">
+  <h1>Lamiya,<br>ekta jinis ache tomar jonno</h1>
+  <p>Taratari kore dekhba na kintu. Aste aste.</p>
+  <button data-next>Khule dekho</button>
+</section>
+<section>
+  <div class="paper"><p>Shob shuru hoisilo</p><div class="big">11</div><p>January theke</p></div>
+  <p>Tokhon ki jantam, puro bochor ta tomar sathei katbe?</p>
+  <button data-next>Tarpor?</button>
+</section>
+<section>
+  <p>11 January theke aj porjonto</p>
+  <div class="big" id="days">0</div>
+  <p>din. Ar tumi ekhono acho. Eita amar kache onek boro bepar.</p>
+  <button data-next>Aro ache</button>
+</section>
+<section>
+  <h1>Pachta tara, pachta kotha</h1>
+  <p>Ekta ekta kore chapo</p>
+  <div class="stars"><svg viewBox="0 0 300 230"><path id="heart" pathLength="1" d="M150 65C180 10 260 10 260 70C260 125 190 170 150 210C110 170 40 125 40 70C40 10 120 10 150 65Z"/></svg><button aria-label="tara 1" style="left:50.0%;top:28.3%">★</button><button aria-label="tara 2" style="left:86.7%;top:21.7%">★</button><button aria-label="tara 3" style="left:71.7%;top:71.7%">★</button><button aria-label="tara 4" style="left:28.3%;top:71.7%">★</button><button aria-label="tara 5" style="left:13.3%;top:21.7%">★</button></div>
+  <p id="note"></p>
+  <button data-next id="go" disabled>Porer ta</button>
+</section>
+<section>
+  <div class="paper">
+    <p>Lamiya,</p>
+    <p>Ei bochor e bhalo din chilo, faltu din o chilo. Kintu tumi chila, tai bochor ta onno rokom lagse.</p>
+    <p>Jodi kokhono tomake koshto diye thaki, sorry. Ar shathe thakar jonno, thank you.</p>
+  </div>
+  <button data-next>Porlam</button>
+</section>
+<section>
+  <h1>Ekta shesh proshno</h1>
+  <p>2027 eo erokom pashe thakba?</p>
+  <button data-next>Haa, thakbo</button><button id="no">Na</button>
+</section>
+<section id="end">
+  <h1>Happy New Year,<br>tumi amar Lamiya</h1>
+  <div class="big">2027</div>
+  <p>Notun bochor e tomar hashi ta jeno ektuo na kome.</p>
+  <button data-next>Aro ekta jinis ache</button>
+</section>
+<section id="name">
+  <div class="name" aria-label="Lamiya"><span style="animation-delay:0.0s">L</span><span style="animation-delay:0.3s">a</span><span style="animation-delay:0.6s">m</span><span style="animation-delay:0.8999999999999999s">i</span><span style="animation-delay:1.2s">y</span><span style="animation-delay:1.5s">a</span><span style="animation-delay:1.7999999999999998s">💖</span></div>
+  <button data-next>Amr msg ta poro 💌</button>
+</section>
+<section id="letter">
+  <div class="paper long"><p>Lamiya, amr babe, amr jan! 🥺❤️</p><p>Happy New Year, pagli! ❤️</p><p>Notun bosorer onk onk suveccha tmk. 2027 salta tmr jonno onk sundor hok. R tmi jeno amr satei sara jibon tako🥺</p><p>January er 11 tarik. Carrom khelte giye tmr sate poricoy. Tkn ki ar jantam, ekta game teke ami amr jiboner eto dami ekta manush peye jabo?</p><p>Protome tmi cile sudu amr friend. Tarpor kota bolte bolte, din katate katate, kkn je tmi amr sobceye kaser manush hoye gele, ami bujhtei pari nai 🫠</p><p>Age din gulo emni emni chole jeto. Ekn sobsomoy tmkei kuji.</p><p>Tmi hoyto bujho o na tmi amr kace koto special 🥺</p><p>Dekte dekte pura bosor ta tmr sate katiye dilam. Ei bosorer hasi, golpo, raag, obiman, sob kicute tmi cile.</p><p>Koto rat je tmr sate kota bolte bolte kete gece, tar hisab nei. Ami jani, amder onk jogra hoice. Jene ba na jene r iccah kore ami moja kore😹 ami tmk onk bar kosto diyeci. Sei sob er jonno ami sotti sorry. Paro to amk maf kore dio.</p><p>Maf na korle jodi biye hoi biyer por kamor dibo😜</p><p>Onk smy raag er mathay emon kota bole feli, jeta mon teke boli na. Pore nijeri karap lage, kintu sobsmy seta muke bolte pari na.</p><p>Hoyto kkno tmr kota bujhte pari nai, kkno kkno tmr feelings er gurutto dite vul koreci. Tmi ja bolte ceyecco seta na sunei nijer moto kotha bole feleci. Jodi emn kicuo kore taki, amk maf kore dio. Ami cesta korbo tmr kota aro mon diye sunte,tmr protita nished mante.tmk dewa kotha gulo rakte</p><p>Ar eto jogra, eto obimaner poreo tmi teke gecho. Er jonno ami tmr kase kritoggo. Ummmmmahhhhh 💋💋 Kace pele chocolate ketam😜</p><p>Sotti bolte, tmr sate rag kore thakte pari na. Kkno kkno mone hoi r kota bolbo na, r msg dibo na. Kintu kichukhon por abar tmkei mone pore. Ki korbo bolo, ovvas hoye gecho tmi!🫠</p><p>Jhogra jotoi hok, ami tmk harate cai na. Raag kore amr chole geleo amr mon ta tmr kasei pore thake.</p><p>Ami cai na amder moddhe kkno vul bojhabujhir jonno onk besi duretto toiri hok.moner moddhe kosto jomiye rekho na. Amio cesta korbo tmr kotha bujhar.</p><p>Noton bosore ami cesta korbo aro jalate😁 Cesta korbo tmr kota aro mon diye sunte.</p><p>Amr ekta-i chaoa, tmi jeno sara jibon amr kasei teke jao. Ei bosor, porer bosor, tar porer sob bosor.</p><p>Jani na amder samne ki ache, koto poriborton ashbe, koto busy hoye jabo amra. Kintu ami cai na somoyer sate sate amder ei valobasa🙂ta hariye jak. Aj jvabe tmr sate fazlamo kori, samneo jeno evabei korte pari.</p><p>Ami valo na, hoyto kkno hobo o na. Kintu tmr jonno protidin ektu ektu kore valo manush hote cai.</p><p>Tmr kace perfect howar dorkar nei, sudu emn ekjon hote cai jar upor tmi vorsa korte paro. Jar sate mon khule kota bolte paro. Jar upor rag korleo ses porjonto vorsa ta thake.</p><p>Aj rat 12 tay sby akaser fireworks dekhbe, ar ami bhabbo tmr kota. Noton bosorer protom wish ta tmr jonnoi.</p><p>Jano, ei bosore onk kicu peyeci, onk kicu sikheci. Kintu sobceye valo jinis holo tmr moto ekta manuser sate poricoy howa. Ekta game theke suru howa golpota je eto dur asbe, seta vabini kkno.</p><p>Ami chai ei 2027 sale amder aro onk sundor smriti hok. Aro onk hasi, paglamo, dustami hok. Jhogra holeo seshe jeno amra abar ager moto hoye jai.</p><p>Ar ha,tmk robin r momo er kotha bole raganor kotha  vule jawar cesta korle kintu hobe na. Eto sohoje par paba na! 😒😂</p><p>Onk valobasi tmk, Lamiya. Hoyto sobsmy mukhe boli na, hoyto bujhate pari na, kintu tmi amr kace onk dami ekjon.</p><p>Happy New Year, amr Lamiya! 🥺❤️</p><p>2027 er protita din valo katuk tmr. Ar amder golpota jeno kkno  ses na hoy. Onek bochor poro jeno bolte pari, sei January er 11 tarike Carrom khelte giye porichoy hoyechilo, ar aj o amra ek sathe achi.</p><p>Amr ei noton bosorer sobceye boro chaoa, tmk onk onk kache chai. Aj, kal, agami bosor, sarajibon. ❤️</p><p>Ummmmmmmahhhhhhhh! 💋💋💋</p><p>Ebar amr chocolate daw🤭💋</p></div>
+  <button id="again">Abar dekhbo</button>
+</section>
+</main>
+<script>
+const s=[...document.querySelectorAll('section')];let i=0,party=false;
+// Keep navigation reliable on mobile Safari and touch-based browsers.
+function show(n){s[i].classList.remove('on');i=n;s[i].classList.add('on');party=['end','name','letter'].includes(s[i].id);document.querySelector('main').scrollTop=0;
+ if(n===2){const t=new Date(),d=Math.max(0,Math.floor((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(2026,0,11))/864e5));
+  let k=0;const e=document.getElementById('days'),id=setInterval(()=>{k=Math.min(d,k+8);e.textContent=k;if(k>=d)clearInterval(id)},30)}}
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{if(i<s.length-1)show(i+1)}));
+const notes=['Tomar choto choto paglami gulo amar khub priyo.','tmi amr sob💖','Porer bochor o golpo gulo tomake-i age bolte chai.','tmi amr santi🤍','Ar sob cheye boro kotha, tumi amar Lamiya.'];
+const seen=new Set();
+document.querySelectorAll('.stars button').forEach((b,n)=>b.onclick=()=>{document.getElementById('note').textContent=notes[n];b.style.color='#b0124f';seen.add(n);if(seen.size===5){document.getElementById('go').disabled=false;document.querySelector('.stars').classList.add('done')}});
+let no=0;document.getElementById('no').addEventListener('click',e=>{const t=['Sure?','Arekbar bhabo','Ei button kaj kore na'];e.target.textContent=t[Math.min(no++,2)];e.target.style.transform=`scale(${Math.max(.6,1-no*.12)})`});
+document.getElementById('again').addEventListener('click',()=>{i=0;party=false;s.forEach((el,n)=>el.classList.toggle('on',n===0));document.querySelector('main').scrollTop=0;document.querySelectorAll('.stars button').forEach(b=>{b.style.color='';});seen.clear();document.getElementById('note').textContent='';document.getElementById('go').disabled=true;document.querySelector('.stars').classList.remove('done');document.getElementById('no').textContent='Na';no=0;});
+const c=document.getElementById('c'),x=c.getContext('2d');let p=[],f=0;
+function size(){const dpr=Math.min(window.devicePixelRatio||1,2);c.width=Math.round(innerWidth*dpr);c.height=Math.round(innerHeight*dpr);c.style.width=innerWidth+'px';c.style.height=innerHeight+'px';x.setTransform(dpr,0,0,dpr,0,0)}size();window.addEventListener('resize',size,{passive:true});
+const stars=Array.from({length:60},()=>[Math.random(),Math.random(),Math.random()*1.6+.4]);
+const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function draw(){x.clearRect(0,0,innerWidth,innerHeight);x.fillStyle='#ffffffcc';
+ stars.forEach(([a,b,r])=>{x.beginPath();x.arc(a*c.width,b*c.height,r,0,7);x.fill()});
+ if(!reduced&&party&&++f%35===0){const a=Math.random()*c.width,b=Math.random()*c.height*.5,col=['#e0487a','#ff8fb1','#b0124f'][f%3];
+  for(let k=0;k<36;k++){const g=k/36*6.283;p.push({x:a,y:b,u:Math.cos(g)*3,v:Math.sin(g)*3,l:60,col})}}
+ p=p.filter(q=>q.l-->0);p.forEach(q=>{q.x+=q.u;q.y+=q.v;q.v+=.04;x.globalAlpha=q.l/60;x.fillStyle=q.col;x.fillRect(q.x,q.y,3,3)});
+ x.globalAlpha=1;if(!reduced)requestAnimationFrame(draw)})();
+if(!reduced)setInterval(()=>{if(!party)return;const e=document.createElement('span');e.className='heart';e.textContent=['💖','🤍','🌸'][Math.floor(Math.random()*3)];e.style.left=Math.random()*95+'%';document.body.appendChild(e);setTimeout(()=>e.remove(),6000)},900);
+</script>
+</body>
+</html>
